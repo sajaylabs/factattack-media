@@ -4,3 +4,4 @@ One line per post: date | pillar | topic | facts used (avoid repeating these).
 - 2026-11-29 | India | 5 things that came from India | shampoo, snakes & ladders (Moksha Patam), Indus Valley shell button, Ludo/Pachisi, chess/chaturanga
 - 2026-11-30 | Science & space | 5 space facts that sound fake | Venus day>year, neutron star sugar cube 1bn tons, Saturn floats, Moon footprints, sunlight 8 min
 - 2026-12-01 | World history | 5 history facts that sound made up | Cleopatra closer to Moon landing, mammoths & pyramids, Oxford older than Aztecs, Emu War, Anglo-Zanzibar 38 min
+- 2026-12-02 | Quiz | 5 answers that sound made up | octopus 3 hearts (+blue blood), banana is a berry/strawberry isn't, flamingo group = flamboyance, polar bear skin is black, Scotland's national animal = unicorn

@@ -17,6 +17,9 @@ def prep(i):
     return fg, bg
 
 slides = [prep(i) for i in range(1, 8)]
+# optional answer-reveal frames ({prefix}_{i}b.png) swapped in REVEAL seconds into a slide (quiz Reels)
+REVEAL = float(os.environ.get("REVEAL", "4.0"))
+reveals = {i - 1: Image.open(f"{prefix}_{i}b.png").convert("RGB") for i in range(1, 8) if os.path.exists(f"{prefix}_{i}b.png")}
 MASK = Image.new("L", (1080, 1350), 255)
 from PIL import ImageDraw
 _d = ImageDraw.Draw(MASK)
@@ -27,6 +30,9 @@ for y in range(45):
 
 def frame(idx, t, d):
     fg, bg = slides[idx]
+    if idx in reveals and t >= REVEAL:
+        a = min(1.0, (t - REVEAL) / 0.15)
+        fg = Image.blend(fg, reveals[idx], a) if a < 1 else reveals[idx]
     p = t / d
     z = 1.0 + 0.07 * p  # slow push-in
     fw, fh = int(1080 * z), int(1350 * z)
