@@ -36,4 +36,8 @@ Sunday's India Reel was not out yet at review time (autopilot posts 7 PM).
 3. Lean into quizzes: make one extra day a quiz (e.g. swap Fri space → quiz) for a week and compare; add a "comment your score" prompt on every quiz.
 4. Confirm the Metricool free cap in the Metricool app (Planner/billing); if it's 20, build Reels for 21–31 Dec for free scheduling in Meta Business Suite.
 
-**Decisions:** none yet.
+**Decisions (Sajay approved all 4 on 6 Dec):**
+- Autopilot updated from today's Reel onward: hook-first cover (~1.5 s), ~30 s Reels (5 s per fact), "Comment your score below 👇" on every quiz.
+- Fri 11 Dec = quiz trial instead of space; back to space from 18 Dec unless next review says otherwise.
+- Metricool limit: Sajay to check in the Metricool app. If it's 20, build the 21–31 Dec Reels for Meta Business Suite. Autopilot now pushes the Reel and reports instead of failing silently if Metricool hits the limit.
+- Next review: compare 3-second skip rate and average watch time against this week (62–100% skipped, 3–10 s watched).
