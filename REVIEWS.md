@@ -41,3 +41,6 @@ Sunday's India Reel was not out yet at review time (autopilot posts 7 PM).
 - Fri 11 Dec = quiz trial instead of space; back to space from 18 Dec unless next review says otherwise.
 - Metricool limit: Sajay to check in the Metricool app. If it's 20, build the 21–31 Dec Reels for Meta Business Suite. Autopilot now pushes the Reel and reports instead of failing silently if Metricool hits the limit.
 - Next review: compare 3-second skip rate and average watch time against this week (62–100% skipped, 3–10 s watched).
+
+**Update later on 6 Dec — new weekly format (Sajay approved, from Mon 7 Dec):**
+Mon space 5-fact · Tue Myth or Fact? · Wed quiz · Thu How does it work? (one object, ~24 s) · Fri One-fact shock (~13.5 s, loops) · Sat quiz · Sun India 5-fact. World history day dropped; Friday quiz trial replaced by One-fact shock. Based on competitor research (see the Fact Attack project doc competitor-research-2026-12). reel.py now supports any number of slides.

@@ -16,10 +16,11 @@ def prep(i):
     bg = ImageEnhance.Brightness(bg).enhance(0.45)
     return fg, bg
 
-slides = [prep(i) for i in range(1, 8)]
+N = len(DUR)  # number of slides = number of durations (7 for 5-fact Reels, fewer for short formats)
+slides = [prep(i) for i in range(1, N + 1)]
 # optional answer-reveal frames ({prefix}_{i}b.png) swapped in REVEAL seconds into a slide (quiz Reels)
 REVEAL = float(os.environ.get("REVEAL", "4.0"))
-reveals = {i - 1: Image.open(f"{prefix}_{i}b.png").convert("RGB") for i in range(1, 8) if os.path.exists(f"{prefix}_{i}b.png")}
+reveals = {i - 1: Image.open(f"{prefix}_{i}b.png").convert("RGB") for i in range(1, N + 1) if os.path.exists(f"{prefix}_{i}b.png")}
 MASK = Image.new("L", (1080, 1350), 255)
 from PIL import ImageDraw
 _d = ImageDraw.Draw(MASK)
