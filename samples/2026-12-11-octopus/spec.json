@@ -1,0 +1,67 @@
+{
+ "bg": "bg.jpg",
+ "dur": [
+  3,
+  5,
+  2
+ ],
+ "hook": [
+  [
+   "AN OCTOPUS",
+   84,
+   "ink"
+  ],
+  [
+   "HAS",
+   84,
+   "ink"
+  ],
+  [
+   "3 HEARTS?!",
+   150,
+   "purple"
+  ]
+ ],
+ "why": [
+  [
+   "2 HEARTS",
+   115,
+   "purple"
+  ],
+  [
+   "PUMP BLOOD TO ITS GILLS",
+   54,
+   "ink"
+  ],
+  [
+   "+",
+   70,
+   "orange"
+  ],
+  [
+   "1 HEART",
+   115,
+   "purple"
+  ],
+  [
+   "PUMPS IT TO THE BODY",
+   54,
+   "ink"
+  ]
+ ],
+ "source": "Sources: Smithsonian, PBS Nature",
+ "payoff": [
+  [
+   "AND ITS BLOOD",
+   74,
+   "white"
+  ],
+  [
+   "IS BLUE",
+   170,
+   "yellow"
+  ]
+ ],
+ "pill": "Send this to someone who won't believe it",
+ "cy": 0.4
+}
