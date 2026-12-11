@@ -37,11 +37,11 @@ def nasa_download(nasa_id, path):
     raise RuntimeError(f"no jpg for {nasa_id}")
 
 
-def photo_bg(path, pos="center", darken=0.25, zoom=1.0):
+def photo_bg(path, pos="center", darken=0.25, zoom=1.0, size="cover"):
     """Full-bleed photo with top/bottom dark fades + vignette so logo, title and card stay readable."""
     ext = os.path.splitext(path)[1].lstrip(".").replace("jpg", "jpeg") or "jpeg"
     b64 = base64.b64encode(open(path, "rb").read()).decode()
-    return f'''<div class="abs" style="inset:0;background:url(data:image/{ext};base64,{b64}) {pos}/cover no-repeat;transform:scale({zoom});"></div>
+    return f'''<div class="abs" style="inset:0;background:url(data:image/{ext};base64,{b64}) {pos}/{size} no-repeat;background-color:#000;transform:scale({zoom});"></div>
 <div class="abs" style="inset:0;background:rgba(0,0,0,{darken});"></div>
 <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(4,1,10,.85) 0%,rgba(4,1,10,0) 22%,rgba(4,1,10,0) 52%,rgba(4,1,10,.9) 100%);"></div>
 <div class="abs" style="inset:0;box-shadow:inset 0 0 220px 60px rgba(0,0,0,.75);"></div>'''
