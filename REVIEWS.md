@@ -80,3 +80,4 @@ Sunday's world-history Reel was not out yet at review time (autopilot posts 7 PM
 3. Confirm the Metricool monthly limit in the app (Planner or plan page). If it's 20, Claude can build the 21–31 Dec Reels ahead for free scheduling in Meta Business Suite.
 
 **Decisions (Sajay, 13 Dec):** don't build the 21–31 Dec Reels for now; autopilot unchanged. Keep raising the unconfirmed Metricool monthly limit in every weekly review until he confirms it.
+- Sajay approved (13 Dec): from Mon 14 Dec every single-fact Reel is numbered as a series ("Fact #1" on 14 Dec, top-right pill + caption line 1) and ends with a "Follow for a new fact daily · 7 PM" pill, plus a "Follow @factattack_in…" caption line. Autopilot updated. Next review: check whether followers start coming in.
