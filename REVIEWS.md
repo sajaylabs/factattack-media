@@ -44,3 +44,37 @@ Sunday's India Reel was not out yet at review time (autopilot posts 7 PM).
 
 **Update later on 6 Dec — new weekly format (Sajay approved, from Mon 7 Dec):**
 Mon space 5-fact · Tue Myth or Fact? · Wed quiz · Thu How does it work? (one object, ~24 s) · Fri One-fact shock (~13.5 s, loops) · Sat quiz · Sun India 5-fact. World history day dropped; Friday quiz trial replaced by One-fact shock. Based on competitor research (see the Fact Attack project doc competitor-research-2026-12). reel.py now supports any number of slides.
+
+## 2026-12-13 — week of Mon 7 – Sun 13 Dec
+Sunday's world-history Reel was not out yet at review time (autopilot posts 7 PM). Reel length isn't reported by Metricool; lengths below are the planned ones.
+
+**Headline**
+- Total Reel views: 288 (6 Reels, Mon–Sat), avg 48 per Reel — down from 461 / avg 77 last week (−38%); reach 251
+- Followers: still 0 (gained 0, lost 0)
+- Likes, comments, saves, shares: all 0
+- Best: Fri 11 Dec One-fact shock "Saturn's rings only ~10 m thick" — 80 views, 4.4 s avg watch, lowest skip (62%)
+- Worst: Thu 10 Dec How does it work? "GPS" — 17 views, 88% skipped in 3 s
+
+| Date | Format | Hook | Views | Reach | Avg watch | Skipped in 3 s |
+|---|---|---|---|---|---|---|
+| 7 Dec | Space 5-fact (~30 s) | Planet rains glass sideways | 28 | 25 | 3.3 s | 67% |
+| 8 Dec | Myth or Fact? (~30 s) | Great Wall visible from space? | 57 | 52 | 4.2 s | 70% |
+| 9 Dec | Quiz (~30 s) | Biggest desert is ICE | 38 | 31 | 3.0 s | 91% |
+| 10 Dec | How does it work? (~24 s) | How does GPS find you? | 17 | 16 | 3.1 s | 88% |
+| 11 Dec | One-fact shock (~13.5 s) | Saturn's rings ~10 m thick | 80 | 67 | 4.4 s | 62% |
+| 12 Dec | Quiz (~30 s) | Babies have MORE bones | 68 | 60 | 2.0 s | 85% |
+
+**Takeaways**
+- The short single-fact Reel won on every measure (most views, longest watch, fewest early swipes); viewers watched about a third of it vs about a tenth of the 24–30 s Reels. This backs the switch to one bright single-fact Reel daily from 14 Dec.
+- Shorter, hook-first Reels didn't fix the early swipe: 62–91% still leave in the first 3 s and average watch fell to 2–4 s (last week 3–10 s).
+- Two weeks in, still 0 followers and 0 likes/saves/shares — Instagram shows each Reel to ~20–70 strangers and none act on it.
+
+**Autopilot**
+- Posted every day Mon–Sat, no failed posts in Metricool. Autopilot enabled; last run (12 Dec) OK. Today's Reel is due at 7 PM (run at 2:43 PM).
+- Note: the 12 Dec Reel went out with Instagram's "AI info" label (Canva AI images); the no-Canva-AI rule from 12 Dec stops this.
+- December posts via Metricool: 12 published (1–12 Dec) + today = 13. Free-plan cap still not shown by Metricool. If 20: 7 left → covers 14–20 Dec, so 21–31 Dec (11 days) at risk. If 50: December is fine.
+
+**Recommendations (pending Sajay's approval — nothing changed)**
+1. Go ahead with the single-fact switch on Monday as planned; judge it next Sunday against clear targets: under 60% skipped in 3 s, 5 s+ average watch, 80+ views per Reel.
+2. Give non-followers a reason to follow: pin the Saturn Reel to the top of the profile, check the bio says what you get ("1 mind-blowing fact every day at 7 PM"), and spend ~10 min a day replying/commenting on bigger Indian trivia/GK accounts.
+3. Confirm the Metricool monthly limit in the app (Planner or plan page). If it's 20, Claude can build the 21–31 Dec Reels ahead for free scheduling in Meta Business Suite.
