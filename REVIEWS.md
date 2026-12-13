@@ -78,3 +78,5 @@ Sunday's world-history Reel was not out yet at review time (autopilot posts 7 PM
 1. Go ahead with the single-fact switch on Monday as planned; judge it next Sunday against clear targets: under 60% skipped in 3 s, 5 s+ average watch, 80+ views per Reel.
 2. Give non-followers a reason to follow: pin the Saturn Reel to the top of the profile, check the bio says what you get ("1 mind-blowing fact every day at 7 PM"), and spend ~10 min a day replying/commenting on bigger Indian trivia/GK accounts.
 3. Confirm the Metricool monthly limit in the app (Planner or plan page). If it's 20, Claude can build the 21–31 Dec Reels ahead for free scheduling in Meta Business Suite.
+
+**Decisions (Sajay, 13 Dec):** don't build the 21–31 Dec Reels for now; autopilot unchanged. Keep raising the unconfirmed Metricool monthly limit in every weekly review until he confirms it.
