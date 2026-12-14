@@ -90,6 +90,16 @@ def logo():
     im = Image.new("RGBA", (max(w, handle.width), h + 12 + handle.height), (0, 0, 0, 0))
     im.alpha_composite(top, (0, 0)); im.alpha_composite(handle, (6, h + 12)); return im
 
+def num_pill(n):
+    """Top-right series pill: 'FACT' in ink, '#N' in purple (A6, from 14 Dec 2026)."""
+    f = font(40); a, b = "FACT ", f"#{n}"
+    wa = f.getlength(a); wb = f.getlength(b); bb = f.getbbox("FACT#0123456789")
+    h = bb[3] - bb[1] + 32; w = int(wa + wb + 56)
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], h // 2, fill=(255, 255, 255, 245))
+    d.text((28, 16 - bb[1]), a, font=f, fill=C["ink"]); d.text((28 + wa, 16 - bb[1]), b, font=f, fill=C["purple"])
+    return im
+
 def outlined(text, size):
     f = font(size, "SemiBold", italic=False); bb = f.getbbox(text)
     im = Image.new("RGBA", (bb[2] - bb[0] + 12, bb[3] - bb[1] + 12), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
@@ -128,6 +138,8 @@ def render(spec, out, stills=None):
     why = card(spec["why"], "white", "orange")
     pay = card(spec["payoff"], "orange", "purple")
     pl = pill(spec.get("pill", "Send this to someone who won't believe it"), 40, "ink", "white", (34, 18))
+    fol = pill(spec.get("follow", "FOLLOW FOR A NEW FACT DAILY \u00b7 7 PM"), 34, "white", "purple", (30, 16))
+    npill = num_pill(spec["num"]) if spec.get("num") else None
     lg = logo(); src = outlined(spec.get("source", ""), 34) if spec.get("source") else None
     CY = int(H * spec.get("cy", 0.55))   # card centre; raise it (e.g. 0.42) when the subject sits low in the photo
 
@@ -140,6 +152,9 @@ def render(spec, out, stills=None):
         bg = (bg * (1 - fade) + 255 * fade).astype(np.uint8)
         fr = Image.fromarray(bg).convert("RGBA")
         fr.alpha_composite(lg, (60, 60))
+        if npill:                                     # FACT #N, level with the logo pill, whole Reel
+            ltop = font(46).getbbox("FACTATTACK"); lh = ltop[3] - ltop[1] + 32
+            fr.alpha_composite(npill, (W - 60 - npill.width, 60 + (lh - npill.height) // 2))
         if t < d1:                                    # HOOK
             out_p = ease_out((t - (d1 - 0.3)) / 0.3) if t > d1 - 0.3 else 0
             place(fr, hook, W / 2, CY - 420 * out_p, pop(t), 1 - out_p)
@@ -151,7 +166,9 @@ def render(spec, out, stills=None):
         else:                                         # PAYOFF
             tt = t - d1 - d2; sc = pop(tt)
             place(fr, pay, W / 2, CY - 40, sc, min(1, tt / 0.12))
-            place(fr, pl, W / 2, CY - 40 + pay.height * sc / 2 + 70, 1.0, ease_out((tt - 0.2) / 0.3))
+            py = CY - 40 + pay.height * sc / 2 + 70
+            place(fr, pl, W / 2, py, 1.0, ease_out((tt - 0.2) / 0.3))
+            place(fr, fol, W / 2, py + pl.height / 2 + 24 + fol.height / 2, 1.0, ease_out((tt - 0.35) / 0.3))
         return fr.convert("RGB")
 
     if stills:
