@@ -1,0 +1,83 @@
+{
+ "bg": "bg.jpg (Wikimedia Commons: Jirafa (Giraffa camelopardalis), parque nacional del Lago Mburo, Uganda, 2024-02-01, DD 73.jpg by Diego Delso, CC BY-SA 4.0; not committed)",
+ "dur": [
+  3,
+  5,
+  2
+ ],
+ "num": 3,
+ "cy": 0.62,
+ "hook": [
+  [
+   "A GIRAFFE HAS",
+   84,
+   "ink"
+  ],
+  [
+   "AS MANY NECK",
+   84,
+   "ink"
+  ],
+  [
+   "BONES AS",
+   84,
+   "ink"
+  ],
+  [
+   "YOU?!",
+   160,
+   "purple"
+  ]
+ ],
+ "why": [
+  [
+   "GIRAFFE NECK:",
+   56,
+   "ink"
+  ],
+  [
+   "7 BONES",
+   120,
+   "purple"
+  ],
+  [
+   "vs",
+   70,
+   "orange"
+  ],
+  [
+   "YOUR NECK:",
+   56,
+   "ink"
+  ],
+  [
+   "7 BONES",
+   120,
+   "purple"
+  ]
+ ],
+ "source": "Sources: GCF, National Geographic",
+ "payoff": [
+  [
+   "SAME 7 BONES,",
+   64,
+   "white"
+  ],
+  [
+   "EACH ONE UP TO",
+   64,
+   "white"
+  ],
+  [
+   "25 CM",
+   170,
+   "yellow"
+  ],
+  [
+   "LONG",
+   64,
+   "white"
+  ]
+ ],
+ "pill": "Send this to someone who won't believe it"
+}
