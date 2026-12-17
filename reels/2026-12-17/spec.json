@@ -1,0 +1,83 @@
+{
+ "bg": "bg.jpg (Wikimedia Commons: Taking a photo of Christmas tree (8302267342).jpg by Takashi Hososhima, CC BY-SA 2.0; cropped, not committed)",
+ "dur": [
+  3,
+  5,
+  2
+ ],
+ "num": 4,
+ "cy": 0.66,
+ "hook": [
+  [
+   "THE FIRST TEXT",
+   84,
+   "ink"
+  ],
+  [
+   "MESSAGE EVER",
+   84,
+   "ink"
+  ],
+  [
+   "SAID...",
+   84,
+   "ink"
+  ],
+  [
+   "MERRY",
+   140,
+   "purple"
+  ],
+  [
+   "CHRISTMAS?!",
+   140,
+   "purple"
+  ]
+ ],
+ "why": [
+  [
+   "3 DEC 1992",
+   116,
+   "purple"
+  ],
+  [
+   "SENT FROM A COMPUTER",
+   56,
+   "ink"
+  ],
+  [
+   "vs",
+   70,
+   "orange"
+  ],
+  [
+   "A PHONE THAT",
+   56,
+   "ink"
+  ],
+  [
+   "COULDN'T TYPE",
+   96,
+   "purple"
+  ]
+ ],
+ "source": "Sources: HISTORY.com, NPR",
+ "payoff": [
+  [
+   "SO THE FIRST",
+   64,
+   "white"
+  ],
+  [
+   "TEXT EVER GOT",
+   64,
+   "white"
+  ],
+  [
+   "0 REPLIES",
+   150,
+   "yellow"
+  ]
+ ],
+ "pill": "Send this to someone who won't believe it"
+}

@@ -19,3 +19,4 @@ One line per post: date | pillar | topic | facts used (avoid repeating these).
 - 2026-12-14 | single-fact | Fact #1 | space | Earth is closest to the Sun in early January (perihelion ~147 million km) vs ~152 million km in early July (aphelion) - seasons come from the 23.4° axial tilt, not distance
 - 2026-12-15 | single-fact | Fact #2 | human body | Astronauts get up to ~3% taller in space (spine stretches without gravity; NASA: Kate Rubins 171 cm on Earth vs 174.4 cm in space); returns to normal back on Earth
 - 2026-12-16 | single-fact | Fact #3 | animals | Giraffes have 7 neck vertebrae, the same number as humans (and most mammals) - each giraffe neck vertebra can be ~25 cm long
+- 2026-12-17 | single-fact | Fact #4 | everyday tech | The first SMS text message ever said "Merry Christmas" - sent 3 Dec 1992 by engineer Neil Papworth from a computer to a Vodafone phone that couldn't type a reply
