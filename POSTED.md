@@ -20,3 +20,4 @@ One line per post: date | pillar | topic | facts used (avoid repeating these).
 - 2026-12-15 | single-fact | Fact #2 | human body | Astronauts get up to ~3% taller in space (spine stretches without gravity; NASA: Kate Rubins 171 cm on Earth vs 174.4 cm in space); returns to normal back on Earth
 - 2026-12-16 | single-fact | Fact #3 | animals | Giraffes have 7 neck vertebrae, the same number as humans (and most mammals) - each giraffe neck vertebra can be ~25 cm long
 - 2026-12-17 | single-fact | Fact #4 | everyday tech | The first SMS text message ever said "Merry Christmas" - sent 3 Dec 1992 by engineer Neil Papworth from a computer to a Vodafone phone that couldn't type a reply
+- 2026-12-18 | single-fact | Fact #5 | Earth & nature | Saharan dust feeds the Amazon - NASA CALIPSO (Yu et al. 2015): ~27.7 million tonnes of Sahara dust land on the Amazon each year, carrying ~22,000 tonnes of phosphorus (plant fertiliser), about what the Amazon loses to rain and floods

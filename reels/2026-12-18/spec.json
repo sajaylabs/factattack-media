@@ -1,0 +1,98 @@
+{
+ "bg": "bg.jpg (NASA ISS013-E-65526, Issaouane Dune Sea, Algeria, ISS Expedition 13 crew photo, 8 Aug 2006; cover-cropped, not committed)",
+ "dur": [
+  3,
+  5,
+  2
+ ],
+ "num": 5,
+ "cy": 0.55,
+ "hook": [
+  [
+   "THE SAHARA",
+   84,
+   "ink"
+  ],
+  [
+   "DESERT FEEDS",
+   84,
+   "ink"
+  ],
+  [
+   "THE",
+   84,
+   "ink"
+  ],
+  [
+   "AMAZON",
+   150,
+   "purple"
+  ],
+  [
+   "RAINFOREST?!",
+   108,
+   "purple"
+  ]
+ ],
+ "why": [
+  [
+   "EVERY YEAR",
+   56,
+   "ink"
+  ],
+  [
+   "~28 MILLION",
+   116,
+   "purple"
+  ],
+  [
+   "TONNES OF SAHARA DUST",
+   56,
+   "ink"
+  ],
+  [
+   "LAND ON THE AMAZON",
+   56,
+   "ink"
+  ],
+  [
+   "carrying",
+   60,
+   "orange"
+  ],
+  [
+   "~22,000 TONNES",
+   104,
+   "purple"
+  ],
+  [
+   "OF PLANT FOOD",
+   56,
+   "ink"
+  ],
+  [
+   "(PHOSPHORUS)",
+   46,
+   "ink"
+  ]
+ ],
+ "source": "Sources: NASA, Geophysical Research Letters",
+ "payoff": [
+  [
+   "A DESERT",
+   64,
+   "white"
+  ],
+  [
+   "FERTILISES A",
+   64,
+   "white"
+  ],
+  [
+   "RAINFOREST",
+   130,
+   "yellow"
+  ]
+ ],
+ "pill": "Send this to someone who won't believe it"
+}
