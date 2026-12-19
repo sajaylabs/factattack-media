@@ -1,0 +1,83 @@
+{
+ "bg": "bg.jpg (Wikimedia Commons 'Ancient Bristlecone Pine Forest 04 30 2022 17.jpg' by Z3lvs, CC0; cover-cropped, not committed)",
+ "dur": [
+  3,
+  5,
+  2
+ ],
+ "num": 6,
+ "cy": 0.55,
+ "hook": [
+  [
+   "THE WORLD'S",
+   84,
+   "ink"
+  ],
+  [
+   "OLDEST TREE IS",
+   84,
+   "ink"
+  ],
+  [
+   "OLDER THAN THE",
+   84,
+   "ink"
+  ],
+  [
+   "PYRAMIDS?!",
+   150,
+   "purple"
+  ]
+ ],
+ "why": [
+  [
+   "METHUSELAH, A",
+   56,
+   "ink"
+  ],
+  [
+   "BRISTLECONE PINE (USA)",
+   56,
+   "ink"
+  ],
+  [
+   "~4,800 YEARS",
+   112,
+   "purple"
+  ],
+  [
+   "vs",
+   70,
+   "orange"
+  ],
+  [
+   "GREAT PYRAMID OF GIZA",
+   56,
+   "ink"
+  ],
+  [
+   "~4,500 YEARS",
+   112,
+   "purple"
+  ]
+ ],
+ "source": "Sources: Guinness World Records, National Geographic",
+ "payoff": [
+  [
+   "AND IT'S",
+   70,
+   "white"
+  ],
+  [
+   "STILL",
+   150,
+   "yellow"
+  ],
+  [
+   "ALIVE",
+   150,
+   "yellow"
+  ]
+ ],
+ "pill": "Send this to someone who won't believe it"
+}
