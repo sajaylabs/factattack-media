@@ -81,3 +81,38 @@ Sunday's world-history Reel was not out yet at review time (autopilot posts 7 PM
 
 **Decisions (Sajay, 13 Dec):** don't build the 21–31 Dec Reels for now; autopilot unchanged. Keep raising the unconfirmed Metricool monthly limit in every weekly review until he confirms it.
 - Sajay approved (13 Dec): from Mon 14 Dec every single-fact Reel is numbered as a series ("Fact #1" on 14 Dec, top-right pill + caption line 1) and ends with a "Follow for a new fact daily · 7 PM" pill, plus a "Follow @factattack_in…" caption line. Autopilot updated. Next review: check whether followers start coming in.
+
+## 2026-12-20 — week of Mon 14 – Sun 20 Dec (first week of bright single-fact Reels, Fact #1–#6)
+Sunday's Fact #7 was not out yet at review time (autopilot posts 7 PM). Metricool gives no Reel length or retention % for these Reels; all are planned at 10 s.
+
+**Headline**
+- Total Reel views: 97 (6 Reels, Mon–Sat), avg 16 per Reel — down from 288 / avg 48 last week (−66%) and 461 the week before; reach 87
+- Followers: still 0 (gained 0, lost 0)
+- Likes, comments, saves, shares: all 0
+- Best: Tue 15 Dec Fact #2 "Astronauts get TALLER in space" — 89 views, 80 reach, 2.8 s avg watch, 82% skipped in 3 s
+- Worst: four Reels with a single view each (Fact #1 Earth closest to Sun, #5 Sahara feeds Amazon, #6 oldest tree)
+
+| Date | Fact | Hook | Views | Reach | Avg watch | Skipped in 3 s |
+|---|---|---|---|---|---|---|
+| 14 Dec | #1 space | Earth closest to the Sun in winter | 1 | 1 | 6.6 s | 100% |
+| 15 Dec | #2 body | Astronauts get taller in space | 89 | 80 | 2.8 s | 82% |
+| 16 Dec | #3 animals | Giraffe has as many neck bones as you | 2 | 1 | 7.6 s | n/a |
+| 17 Dec | #4 tech | First SMS said "Merry Christmas" | 3 | 3 | 3.1 s | 67% |
+| 18 Dec | #5 nature | Sahara feeds the Amazon | 1 | 1 | 0.9 s | 100% |
+| 19 Dec | #6 records | Oldest tree older than the pyramids | 1 | 1 | 3.7 s | 100% |
+
+Account-wide daily views (all formats) also dropped to 1–16 a day from 13 Dec (except 76 on 15 Dec), vs 26–78 a day on 7–12 Dec. The last old-format Reel (13 Dec, Statue of Liberty) also got only 15 views.
+
+**Takeaways**
+- Instagram has almost stopped showing the Reels to strangers since ~13 Dec: 5 of 6 Reels reached 1–3 people. With 0 followers, every view has to come from recommendations, so this looks like a distribution problem, not a verdict on the new format (it started a day before the format changed).
+- The single Reel that did get shown (Fact #2) behaved like the old ones: 82% swiped away in 3 s, 2.8 s average watch out of 10 s. Too little data to judge the bright format yet.
+- Third week with zero likes, saves, shares, comments and followers.
+
+**Autopilot**
+- Posted every day Mon–Sat (14–19 Dec), no failed posts in Metricool. Autopilot enabled; last run (19 Dec) OK. Today's Reel due at 7 PM (run at 2:43 PM).
+- December posts via Metricool: 19 published (1–19 Dec) + today = 20. Free-plan cap still not confirmed. If 20: today's Reel uses the last slot and 21–31 Dec (11 days) can't go out through Metricool; the autopilot will push each Reel to the repo and report it for manual posting. If 50: December is fine.
+
+**Recommendations (pending Sajay's approval — nothing changed)**
+1. Check Instagram's Account Status (Profile → menu → Account status / "What can't be recommended"). If the account or any Reel is marked as not eligible for recommendations, fix or appeal that first; nothing else matters until strangers see the Reels again.
+2. Run a reach test this week: post 1–2 Reels directly from the Instagram app with in-app trending audio (instead of auto-publishing via Metricool with our own music), or as an Instagram Trial Reel, and compare views with the autopilot's.
+3. Confirm the Metricool monthly limit today. If it's 20, let Claude build the 21–31 Dec Reels ahead so they can be scheduled free in Meta Business Suite.
